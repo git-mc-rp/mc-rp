@@ -39,3 +39,4 @@ Site estático pronto para publicar em `https://git-mc-rp.github.io/mc-rp/`.
 A página foi produzida sem JavaScript, formulários, bibliotecas externas, fontes remotas ou ferramentas de analytics.
 
 **Responsável pela privacidade:** Gabriel Araujo (@Lufano). Contato: mine.mcrp@gmail.com.
+Site institucional MC-RP
