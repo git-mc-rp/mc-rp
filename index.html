@@ -10,14 +10,14 @@
   <meta property="og:description" content="Experiências de roleplay, comunidade e compromisso com a segurança digital.">
   <meta property="og:url" content="https://git-mc-rp.github.io/mc-rp/">
   <title>MC-RP | Comunidade Minecraft Roleplay</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/pena.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <div class="container header-row">
-      <a class="brand" href="./" aria-label="MC-RP, página inicial"><span class="brand-mark" aria-hidden="true">MC</span><span>MC-RP<small>MINECRAFT ROLEPLAY</small></span></a>
+      <a class="brand" href="./" aria-label="MC-RP, página inicial"><img class="pena" src="assets/pena.png" alt=""><img width="94" src="assets/mc-rp.png" alt="MC-RP®"></a>
       <nav aria-label="Navegação principal">
         <a href="./" aria-current="page">Início</a>
         <a href="contato.html">Contato</a>
@@ -27,61 +27,29 @@
   </header>
 
   <main id="conteudo">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">Comunidade Minecraft Roleplay</span>
-          <h1>Histórias criadas por <span class="accent">quem joga.</span></h1>
-          <p class="lead">A MC-RP reúne projetos e servidores de Minecraft dedicados à interpretação de personagens, convivência e construção coletiva de mundos. Aqui você encontra nossos canais institucionais e informações sobre privacidade.</p>
-          <div class="actions">
-            <a class="button" href="https://discord.com/invite/ZTmmkZRVCZ" target="_blank" rel="noopener noreferrer">Abrir Discord de tickets ↗</a>
-            <a class="button secondary" href="privacidade.html">Conhecer a política de privacidade</a>
-          </div>
-        </div>
-        <aside class="hero-panel" aria-label="Compromissos da comunidade">
-          <div class="symbol" aria-hidden="true">✦</div>
-          <h2>Uma comunidade, vários mundos.</h2>
-          <p>Nosso compromisso é proporcionar experiências de jogo com respeito, proteção das contas e transparência sobre o uso de informações pessoais.</p>
-          <div class="chips"><span class="chip">Servidores MC-RP</span><span class="chip">Comunidade 13+</span><span class="chip">Privacidade</span></div>
-        </aside>
+    <section class="cover container">
+      <div class="intro"><h1>Como jogar<br>na Cívora</h1>
+        <p>Use a conta do Discord com a qual você vai jogar. A verificação pela Epic Kids Web Services (KWS) será vinculada a essa conta.</p>
+        <a class="button" href="#cargos">Consultar os cargos ↓</a>
       </div>
+      <img class="scene" src="assets/civora.webp" alt="Brasão da Cívora sobre a praça do servidor de Minecraft">
     </section>
-
-    <section class="section" aria-labelledby="institucional">
-      <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">O que fazemos</span>
-          <h2 id="institucional">Muito além de um servidor.</h2>
-          <p>Jogabilidade, personagens e ferramentas próprias para uma comunidade em constante evolução.</p>
-        </div>
-        <div class="cards">
-          <article class="card"><span class="icon-tile" aria-hidden="true">✧</span><h3>Roleplay e comunidade</h3><p>Projetos como o Cívora permitem viver histórias, desenvolver personagens e participar da construção de uma sociedade virtual.</p></article>
-          <article class="card"><span class="icon-tile" aria-hidden="true">♧</span><h3>Segurança e convivência</h3><p>As regras e ferramentas de moderação buscam reduzir abusos, proteger contas e tornar as interações mais seguras.</p></article>
-          <article class="card"><span class="icon-tile" aria-hidden="true">◎</span><h3>Transparência</h3><p>Explicamos quais informações podem ser tratadas, para que são utilizadas e como solicitar acesso, correção ou exclusão.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="protecoes">
-      <div class="container">
-        <div class="banner">
-          <div><span class="eyebrow">Proteção de dados</span><h2 id="protecoes">Sua conta e sua privacidade importam.</h2><p>A MC-RP poderá utilizar a Epic Games Kids Web Services para aferição etária, conforme os módulos implementados. O tratamento de endereços IP tem finalidade restrita à segurança de contas e à identificação de contas duplicadas.</p></div>
-          <a class="button secondary" href="privacidade.html">Como seus dados são tratados</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="ajuda">
-      <div class="container">
-        <div class="section-heading"><span class="eyebrow">Precisa de ajuda?</span><h2 id="ajuda">Estamos disponíveis para ouvir você.</h2><p>Solicitações de privacidade, dúvidas institucionais e contato com a administração podem ser encaminhados pelo e-mail oficial ou pelo Discord de tickets.</p></div>
-        <div class="actions"><a class="button" href="contato.html">Acessar canais de contato</a><a class="button secondary" href="mailto:mine.mcrp@gmail.com?subject=MC-RP%20-%20Privacidade">Enviar e-mail</a></div>
-      </div>
+    <section class="container roles" id="cargos">
+      <h2><img width="46" height="46" src="assets/brasao.png" alt=""> Acesso por cargo</h2>
+      <p>O bot sincronizará seu cargo no Discord. O IP do servidor e os chats de jogo ficarão disponíveis somente após essa sincronização. Ao entrar no Minecraft, o servidor consultará o cargo da sua conta vinculada para aplicar as permissões.</p>
+      <dl>
+        <dt>Sem cargo de verificação</dt><dd>O IP e os chats de jogo ficam indisponíveis.</dd>
+        <dt>Verificado</dt><dd>Acesso ao IP e aos chats permitidos para esse cargo. Nos canais de controle parental, as orientações sobre sua importância ficarão fixadas no topo. No Minecraft, algumas permissões serão restritas.</dd>
+        <dt>Verificado +18</dt><dd>Acesso completo aos canais e recursos de jogador no Discord e no Minecraft após a confirmação de maioridade.</dd>
+      </dl>
+      <a href="privacidade.html#idade">Como os dados da verificação são usados</a>
+      <span aria-hidden="true"> · </span><a href="contato.html">Preciso de ajuda com meu cargo</a>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top"><div><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">MC</span><span>MC-RP<small>MINECRAFT ROLEPLAY</small></span></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="./">Início</a><a href="contato.html">Contato</a><a href="privacidade.html">Política de Privacidade</a></div></div>
+      <div class="footer-top"><div><a class="brand" href="./"><img class="pena" src="assets/pena.png" alt=""><img width="94" src="assets/mc-rp.png" alt="MC-RP®"></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="./">Início</a><a href="contato.html">Contato</a><a href="privacidade.html">Política de Privacidade</a></div></div>
       <div class="footer-bottom">© 2026 MC-RP. Projeto independente, sem afiliação oficial com Mojang, Microsoft, Discord ou Epic Games.</div>
     </div>
   </footer>

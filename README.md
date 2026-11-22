@@ -8,7 +8,9 @@ Site estático pronto para publicar em `https://git-mc-rp.github.io/mc-rp/`.
 - `contato.html`: contato com o responsável e acesso ao Discord de tickets.
 - `privacidade.html`: Política de Privacidade abrangendo servidores MC-RP e integração etária Epic/KWS.
 - `styles.css`: identidade visual responsiva compartilhada.
-- `favicon.svg`: ícone original da marca MC-RP.
+- `assets/`: pena oficial da MC-RP®, logotipo, brasão e banner da Cívora.
+
+A página descreve o fluxo previsto entre Epic KWS, Discord e Minecraft. O bot e a integração de permissões do servidor são serviços externos a este site estático.
 
 ## Como publicar
 

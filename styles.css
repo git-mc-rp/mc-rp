@@ -138,3 +138,49 @@ th { color: #f2fbf8; background: #1b3038; font-weight: 700; }
   .button { transition: none; }
   .button:hover { transform: none; }
 }
+
+/* Identidade da Cívora */
+:root {
+  --bg: #131418;
+  --surface: #202126;
+  --border: #414147;
+  --primary: #ffd478;
+  --warm: #efb94f;
+  --muted: #c9c7c2;
+  --radius: 3px;
+}
+body::before, .eyebrow::before { display: none; }
+.site-header, .site-footer { background: #151519; }
+.site-header::after {
+  display: block;
+  content: "";
+  height: 3px;
+  background: linear-gradient(to right, #008600 25%, #d89100 25% 50%, #96102b 50% 75%, #292b90 75%);
+}
+.brand { gap: 9px; }
+.pena { width: 40px; height: 40px; background: #f5eee0; padding: 4px; }
+.cover { display: grid; grid-template-columns: 4fr 6fr; align-items: center; gap: 4%; padding-block: clamp(32px,6vw,82px); }
+.intro h1 { font: bold clamp(2.7rem,5.1vw,5rem)/1 Georgia,serif; letter-spacing: -.055em; margin: 0 0 22px; }
+.intro p { max-width: 43ch; color: #dedbd5; margin-bottom: 24px; }
+.scene { display: block; width: 100%; border-bottom: 4px solid #d89100; }
+.roles { scroll-margin-top: 135px; padding-bottom: 64px; }
+.roles h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; }
+.roles > p { max-width: 82ch; }
+.roles dl { margin: 25px 0; display: grid; grid-template-columns: minmax(185px,1fr) 3fr; }
+.roles dt, .roles dd { border-top: 1px solid var(--border); padding: 16px 10px; margin: 0; }
+.roles dt { color: var(--primary); font-weight: 750; }
+.button, nav a, .toc, .legal, .banner, .meta span { border-radius: 3px; }
+nav a[aria-current="page"], nav a:hover { background: #34312c; }
+.button { color: #231c11; }
+.button:hover { background: #ffe7ac; color: #241c0b; }
+a:hover { color: #ffe7ac; }
+.card, .banner, .legal { background: var(--surface); border-color: var(--border); }
+.eyebrow, .lead, .banner p, .legal p, .legal li { color: #d8d5d0; }
+.contact-card .icon-tile { display: none; }
+@media (max-width: 700px) {
+  .cover { grid-template-columns: 1fr; gap: 25px; }
+  .scene { grid-row: 1; }
+  .roles dl { display: block; }
+  .roles dt { padding-bottom: 0; }
+  .roles dd { border: 0; padding-top: 5px; }
+}
