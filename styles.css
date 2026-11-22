@@ -139,7 +139,7 @@ th { color: #f2fbf8; background: #1b3038; font-weight: 700; }
   .button:hover { transform: none; }
 }
 
-/* Identidade da Cívora */
+/* Identidade de Cívora */
 :root {
   --bg: #131418;
   --surface: #202126;
@@ -176,7 +176,11 @@ nav a[aria-current="page"], nav a:hover { background: #34312c; }
 a:hover { color: #ffe7ac; }
 .card, .banner, .legal { background: var(--surface); border-color: var(--border); }
 .eyebrow, .lead, .banner p, .legal p, .legal li { color: #d8d5d0; }
-.contact-card .icon-tile { display: none; }
+.contact-page .page-top h1 { display: flex; align-items: center; gap: 14px; font-family: Georgia, serif; }
+.contact-page .contact-card .subtitle { color: var(--muted); }
+.contact-page .check-steps li { background: var(--surface); border-radius: var(--radius); }
+.contact-page .check-steps li::before { background: #34312c; border-radius: var(--radius); }
+.contact-page .button.secondary:hover { background: #34312c; color: var(--primary); }
 @media (max-width: 700px) {
   .cover { grid-template-columns: 1fr; gap: 25px; }
   .scene { grid-row: 1; }
