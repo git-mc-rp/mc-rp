@@ -1,6 +1,7 @@
 const form = document.querySelector('#termo');
 const campos = form.elements;
 const responsavel = document.querySelector('#responsavel');
+const adolescente = document.querySelector('#adolescente');
 const download = form.querySelector('button');
 const mensagem = document.querySelector('#mensagem');
 let municipios = {};
@@ -8,6 +9,7 @@ let municipios = {};
 function atualizarModo() {
   const adulto = campos.modo.value === 'adulto';
   responsavel.hidden = responsavel.disabled = adulto;
+  adolescente.hidden = adolescente.disabled = adulto;
   document.querySelector('#nome-label').textContent = adulto ? 'Nome completo' : 'Nome completo do responsável';
   document.querySelector('#cpf-label').textContent = adulto ? 'CPF' : 'CPF do responsável';
   download.disabled = !window.jspdf || (!adulto && !Object.keys(municipios).length);
@@ -45,7 +47,7 @@ form.addEventListener('submit', (evento) => {
     campos.cpf.reportValidity();
     return;
   }
-  if (![dados.nome, dados.minecraft, dados.discord].every(Boolean)) {
+  if (![dados.nome, dados.minecraft, dados.discord, dados.modo === 'adulto' || dados.adolescenteNome].every(Boolean)) {
     mensagem.textContent = 'Preencha o nome e os usuários das duas contas.';
     return;
   }
