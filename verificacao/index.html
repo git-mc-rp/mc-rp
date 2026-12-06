@@ -18,21 +18,29 @@
       <a class="brand" href="../" aria-label="MC-RP, página inicial"><img class="pena" src="../assets/pena.png" alt=""><img width="94" src="../assets/mc-rp.png" alt="MC-RP®"></a>
       <nav aria-label="Navegação principal">
         <a href="../">Início</a>
+        <a href="../verificacao/" aria-current="page">Verificação</a>
         <a href="../contato.html">Contato</a>
+        <a href="../termos.html">Termos de Uso</a>
         <a href="../privacidade.html">Privacidade</a>
-        <a href="./" aria-current="page">Verificação</a>
+        <details class="documentos-menu"><summary>Documentos</summary><div><a href="../protecao.html">Proteção de Crianças e Adolescentes</a>
+        <a href="../politica-verificacao.html">Verificação de Idade e Documentos</a></div></details>
       </nav>
     </div>
   </header>
 <main id="conteudo" class="container verificacao">
   <div class="page-top">
   <h1>Verificação</h1>
-  <p class="lead">Preencha o termo de participação no Cívora RP e assine o PDF pelo Gov.br.</p>
+  <p class="lead">Use a conta Discord vinculada ao seu Minecraft. Escolha o caminho conforme sua faixa etária.</p>
   </div>
+  <section class="verificacao-caminhos contact-grid" aria-label="Caminhos de verificação">
+    <article class="card"><h2>18 anos ou mais</h2><p>Acesse o canal oficial de verificação +18 e siga a instrução fixada. Se o Discord pedir, confirme seu grupo etário na própria plataforma.</p><p><a href="https://support.discord.com/hc/pt-br/articles/30326565624343-Como-confirmar-seu-grupo-et%C3%A1rio-no-Discord">Ajuda oficial do Discord</a></p><a href="#termo" data-modo="adulto">Não consigo acessar o canal: gerar declaração</a></article>
+    <article class="card"><h2>13 a 17 anos</h2><p>Peça a seu responsável legal para preencher e assinar a autorização parental pelo Gov.br.</p><a href="#termo" data-modo="menor">Gerar autorização parental</a></article>
+  </section>
+  <h2>Gerar termo para assinatura</h2>
   <form id="termo" class="card">
     <fieldset class="modos">
       <legend>Tipo de verificação</legend>
-      <label><input type="radio" name="modo" value="menor" checked> Menor de 18 anos</label>
+      <label><input type="radio" name="modo" value="menor" checked> 13 a 17 anos</label>
       <label><input type="radio" name="modo" value="adulto"> 18 anos ou mais</label>
     </fieldset>
     <label><span id="nome-label">Nome completo do responsável</span><input name="nome" required maxlength="120"></label>
@@ -51,7 +59,7 @@
     <fieldset id="adolescente"><legend>Identificação do adolescente</legend><label>Nome completo do adolescente<input name="adolescenteNome" required maxlength="120"></label><label>UUID do Minecraft, se disponível<input name="uuid" maxlength="36"></label></fieldset>
     <label>Nickname no Minecraft<input name="minecraft" required maxlength="32"></label>
     <label>ID ou nome de usuário no Discord do jogador<input name="discord" required maxlength="64"></label>
-    <p>O PDF é gerado no navegador. Consulte a <a href="../politica-verificacao.html">Política de Verificação de Idade e Documentos</a> e a <a href="../protecao.html">Política de Proteção de Crianças e Adolescentes</a>.</p>
+    <p>O PDF é gerado no navegador e registra a data-limite de guarda caso seja aprovado. Consulte a <a href="../politica-verificacao.html">Política de Verificação de Idade e Documentos</a> e a <a href="../protecao.html">Política de Proteção de Crianças e Adolescentes</a>.</p>
     <button type="submit" class="button" disabled>Fazer download do termo</button>
     <p id="mensagem" role="status"></p>
   </form>
@@ -59,13 +67,13 @@
     <h2 id="assinar">Assinatura e envio</h2>
     <p><a href="https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica/assinatura-eletronica/">Assinar pelo Gov.br</a></p>
     <button type="button" class="button secondary" disabled>Enviar termo assinado</button>
-    <p>Envio indisponível enquanto o armazenamento privado estiver em configuração.</p>
+    <p>O envio seguro ainda está em preparação. Guarde o PDF assinado até a abertura do portal de envio.</p>
   </section>
 </main>
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-top"><div><a class="brand" href="../"><img class="pena" src="../assets/pena.png" alt=""><img width="94" src="../assets/mc-rp.png" alt="MC-RP®"></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="../termos.html">Termos de Uso</a><a href="../">Início</a><a href="../contato.html">Contato</a><a href="../privacidade.html">Política de Privacidade</a></div></div>
-      <div class="footer-bottom">© 2026 MC-RP®. MC-RP® é uma marca registrada desde 2024. Projeto independente, sem afiliação oficial com Mojang, Microsoft, Discord ou Epic Games.</div>
+      <div class="footer-top"><div><a class="brand" href="../"><img class="pena" src="../assets/pena.png" alt=""><img width="94" src="../assets/mc-rp.png" alt="MC-RP®"></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="../termos.html">Termos de Uso</a><a href="../privacidade.html">Privacidade</a><a href="../protecao.html">Proteção de Crianças e Adolescentes</a><a href="../politica-verificacao.html">Verificação de Idade e Documentos</a><a href="../verificacao/">Verificação</a></div></div>
+      <div class="footer-bottom">© 2026 MC-RP®. MC-RP® é uma marca registrada desde 2024. Projeto independente, sem afiliação oficial com Mojang, Microsoft ou Discord.</div>
     </div>
   </footer>
 

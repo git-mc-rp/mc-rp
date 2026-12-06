@@ -16,3 +16,7 @@
 .assinatura { margin-top: 2rem; }
 .assinatura p:last-child { margin-top: .75rem; }
 #mensagem:empty { display: none; }
+
+.verificacao-caminhos { max-width: 62rem; }
+.verificacao-caminhos h2 { font-size: 1.45rem; margin-top: 0; }
+#termo { scroll-margin-top: 10rem; }

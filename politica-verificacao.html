@@ -8,9 +8,12 @@
       <a class="brand" href="./" aria-label="MC-RP, página inicial"><img class="pena" src="assets/pena.png" alt=""><img width="94" src="assets/mc-rp.png" alt="MC-RP®"></a>
       <nav aria-label="Navegação principal">
         <a href="./">Início</a>
-        <a href="contato.html">Contato</a>
-        <a href="privacidade.html">Privacidade</a>
-        <a href="verificacao/">Verificação</a>
+        <a href="./verificacao/">Verificação</a>
+        <a href="./contato.html">Contato</a>
+        <a href="./termos.html">Termos de Uso</a>
+        <a href="./privacidade.html">Privacidade</a>
+        <details class="documentos-menu"><summary>Documentos <span class="sr-only">(seção atual)</span></summary><div><a href="./protecao.html">Proteção de Crianças e Adolescentes</a>
+        <a href="./politica-verificacao.html" aria-current="page">Verificação de Idade e Documentos</a></div></details>
       </nav>
     </div>
   </header>
@@ -25,26 +28,29 @@
 1.3. A troca de conta Minecraft ou Discord vinculada invalida a verificação anterior e exige novo procedimento.</p>
 <hr />
 <h2>2. Verificação para Adultos (18 anos ou mais)</h2>
-<h3>2.1. Verificação pelo Discord</h3>
-<p>Em Cívora, use a conta Discord com a qual vai jogar e siga o fluxo de verificação divulgado pela equipe, incluindo a Epic KWS quando aplicável.</p>
-<h3>2.2. Limitações conhecidas do mecanismo do Discord</h3>
-<p>O acesso ao canal +18 no Discord indica apenas que a conta não foi bloqueada pela restrição de canal da plataforma naquele momento. O bot não consegue distinguir, apenas pela API do Discord, entre:
-- Conta verificada documentalmente pelo Discord como adulta.
-- Conta com data de nascimento autodeclarada como adulta.
-- Conta de terceiro utilizada indevidamente.</p>
-<p>Por essa razão, caso surjam indícios de inconsistência etária, denúncia fundamentada ou exigência legal/regulatória superior, a Administração poderá exigir validação complementar pelo procedimento alternativo.</p>
-<h3>2.3. Procedimento alternativo para adultos</h3>
-<p>Quando a conferência fora do Discord for necessária, a aba <a href="verificacao/">Verificação</a> permite gerar uma declaração de maioridade com nome completo e CPF para assinatura eletrônica pelo Gov.br. O modelo está em revisão e o envio depende de ativação do canal seguro.</p>
+<h3>2.1. Confirmação pelo Discord</h3>
+<ol>
+<li>Use a mesma conta Discord que você vincula ao Minecraft.</li>
+<li>Se você tem 18 anos ou mais, abra o canal oficial de verificação marcado como +18 no servidor MC-RP. Se o Discord pedir, confirme seu grupo etário na própria plataforma. A estimativa facial é uma das opções que a plataforma pode disponibilizar.</li>
+<li>Quando o Discord liberar o acesso, siga a instrução de confirmação fixada no canal.</li>
+</ol>
+<p><a href="https://support.discord.com/hc/pt-br/articles/30326565624343-Como-confirmar-seu-grupo-et%C3%A1rio-no-Discord">Como confirmar seu grupo etário no Discord</a></p>
+<h3>2.2. O que a MC-RP registra</h3>
+<p>A interação no canal oficial é o sinal usado no fluxo rápido da MC-RP. O Discord controla o acesso ao canal e mantém privado o resultado detalhado da confirmação de idade. A interação não transmite ao bot a data de nascimento, imagens faciais ou documentos usados no Discord.</p>
+<h3>2.3. Declaração de maioridade</h3>
+<p>Quem tem 18 anos ou mais e não consegue usar o canal pode gerar a declaração na <a href="verificacao/#termo">aba Verificação</a> e assiná-la via Gov.br. O envio seguro e a análise pela equipe serão habilitados na próxima etapa. A aprovação pela MC-RP se aplica aos recursos que ela administra. O Discord mantém seus próprios controles de acesso a espaços +18.</p>
 <hr />
 <h2>3. Procedimento para Adolescentes (13 a 17 anos)</h2>
-<p>Adolescentes não são encaminhados ao canal +18 do Discord. O fluxo obrigatório é:
-1. Acesso à <a href="verificacao/">aba Verificação</a>.
-2. Preenchimento do formulário com os dados mínimos do responsável legal, nome do adolescente e identificação das contas Minecraft (nick e UUID opcional) e Discord (ID ou nome de usuário) do adolescente. O formulário dispensa idade e data de nascimento.
-3. Geração automática do <strong>Termo de Autorização Parental</strong> em formato PDF contendo os dados preenchidos e um código identificador único.
-4. Assinatura eletrônica do documento pelo responsável legal, preferencialmente por meio da <strong>Assinatura Eletrônica Gov.br</strong> (assinatura avançada, Lei nº 14.063/2020) ou certificado digital ICP-Brasil (assinatura qualificada).
-5. Quando disponível, envio do arquivo assinado pelo canal seguro no site. Até a ativação desse canal, o portal oferece a geração do termo. Preserve o PDF assinado e evite enviar documentos em chats ou tickets.
-6. Análise administrativa por membro autorizado da equipe.
-7. Em caso de aprovação, o sistema registra a decisão e aciona o bot para liberar as permissões correspondentes à faixa de adolescente.</p>
+<p>Adolescentes não são encaminhados ao canal +18 do Discord. As etapas abaixo descrevem o fluxo previsto.</p>
+<ol>
+<li>Acesso à <a href="verificacao/">aba Verificação</a>.</li>
+<li>Preenchimento do formulário com os dados mínimos do responsável legal, nome do adolescente e identificação das contas Minecraft (nick e UUID opcional) e Discord (ID ou nome de usuário) do adolescente. O formulário dispensa idade e data de nascimento.</li>
+<li>Geração automática do <strong>Termo de Autorização Parental</strong> em formato PDF contendo os dados preenchidos e um código identificador único.</li>
+<li>Assinatura eletrônica do documento pelo responsável legal, preferencialmente por meio da <strong>Assinatura Eletrônica Gov.br</strong> (assinatura avançada, Lei nº 14.063/2020) ou certificado digital ICP-Brasil (assinatura qualificada).</li>
+<li>Quando disponível, envio do arquivo assinado pelo canal seguro no site. Até a ativação desse canal, o portal oferece a geração do termo. Preserve o PDF assinado e evite enviar documentos em chats ou tickets.</li>
+<li>Análise administrativa por membro autorizado da equipe.</li>
+<li>Em caso de aprovação, o sistema registra a decisão e aciona o bot para liberar as permissões correspondentes à faixa de adolescente.</li>
+</ol>
 <h3>3.1. Necessidade do CPF e legitimidade da representação legal</h3>
 <ul>
 <li><strong>CPF do responsável:</strong> coletado exclusivamente para permitir a conferência da assinatura eletrônica (Gov.br/ICP-Brasil) e a identificação inequívoca do signatário no termo.</li>
@@ -54,20 +60,24 @@
 <h2>4. Análise Administrativa, Segurança e Eliminação de Documentos</h2>
 <p>4.1. <strong>Acesso restrito:</strong> Somente administradores maiores de 18 anos, formalmente autorizados e sob termo de confidencialidade, podem visualizar solicitações de verificação. O envio será habilitado após a configuração dos controles de acesso e do registro de auditoria.<br />
 4.2. <strong>Conferência da assinatura:</strong> O administrador verifica a validade criptográfica da assinatura eletrônica (por exemplo, no portal oficial <code>validar.iti.gov.br</code>), a correspondência entre os dados do formulário e do termo, e a integridade do arquivo.<br />
-4.3. <strong>Eliminação de documentos:</strong>
-- Documentos rejeitados ou incompletos são eliminados após a decisão definitiva, conforme o prazo de retenção aplicável.
-- Eventuais documentos auxiliares de conferência são eliminados imediatamente após a conclusão da análise.
-- O Termo de Autorização Parental aprovado é mantido em armazenamento criptografado apenas pelo período necessário à vigência da conta e eventual comprovação legal, sendo eliminado com descarte seguro após o encerramento do prazo aplicável.</p>
-<p>4.4. <strong>Registro mínimo necessário da decisão:</strong> Independentemente da eliminação de documentos auxiliares, o banco de dados mantém apenas o registro mínimo auditável:
-- ID interno da solicitação.
-- UUID do Minecraft e ID do Discord vinculados.
-- Status (<code>NAO_VERIFICADO</code>, <code>PENDENTE</code>, <code>APROVADO_ADOLESCENTE</code>, <code>APROVADO_ADULTO</code>, <code>REJEITADO</code>, <code>REVOGADO</code>).
-- Método de verificação utilizado.
-- Data e hora da decisão e identificador do administrador responsável.
-- Hash criptográfico (SHA-256) do documento aprovado, quando aplicável.</p></article><div class="section"><a href="verificacao/">Acessar a aba Verificação</a></div></main>
+4.3. <strong>Eliminação de documentos:</strong></p>
+<ul>
+<li>Documentos rejeitados ou incompletos são eliminados após a decisão definitiva, conforme o prazo de retenção aplicável.</li>
+<li>Eventuais documentos auxiliares de conferência são eliminados imediatamente após a conclusão da análise.</li>
+<li>Quando o envio seguro estiver disponível, os termos assinados e aprovados poderão ser guardados por até a data-limite indicada no termo, calculada em até cinco anos a partir da emissão, com acesso exclusivo às pessoas autorizadas da triagem que tenham assinado termo de confidencialidade. A exclusão poderá ocorrer antes desse prazo, inclusive por solicitação a <a href="mailto:suporte@laboria.com.br">suporte@laboria.com.br</a>, observadas as obrigações legais de conservação.</li>
+</ul>
+<p>4.4. <strong>Registro mínimo necessário da decisão:</strong> Independentemente da eliminação de documentos auxiliares, o sistema de triagem manterá o registro mínimo auditável:</p>
+<ul>
+<li>ID interno da solicitação.</li>
+<li>UUID do Minecraft e ID do Discord vinculados.</li>
+<li>Status (<code>NAO_VERIFICADO</code>, <code>PENDENTE</code>, <code>APROVADO_ADOLESCENTE</code>, <code>APROVADO_ADULTO</code>, <code>REJEITADO</code>, <code>REVOGADO</code>).</li>
+<li>Método de verificação utilizado.</li>
+<li>Data e hora da decisão e identificador do administrador responsável.</li>
+<li>Hash criptográfico (SHA-256) do documento aprovado, quando aplicável.</li>
+</ul></article><div class="section"><a href="verificacao/">Acessar a aba Verificação</a></div></main>
 <footer class="site-footer">
     <div class="container">
-      <div class="footer-top"><div><a class="brand" href="./"><img class="pena" src="assets/pena.png" alt=""><img width="94" src="assets/mc-rp.png" alt="MC-RP®"></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="./">Início</a><a href="contato.html">Contato</a><a href="privacidade.html">Política de Privacidade</a></div></div>
-      <div class="footer-bottom">© 2026 MC-RP®. MC-RP® é uma marca registrada desde 2024. Projeto independente, sem afiliação oficial com Mojang, Microsoft, Discord ou Epic Games.</div>
+      <div class="footer-top"><div><a class="brand" href="./"><img class="pena" src="assets/pena.png" alt=""><img width="94" src="assets/mc-rp.png" alt="MC-RP®"></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="./termos.html">Termos de Uso</a><a href="./privacidade.html">Privacidade</a><a href="./protecao.html">Proteção de Crianças e Adolescentes</a><a href="./politica-verificacao.html">Verificação de Idade e Documentos</a><a href="./verificacao/">Verificação</a></div></div>
+      <div class="footer-bottom">© 2026 MC-RP®. MC-RP® é uma marca registrada desde 2024. Projeto independente, sem afiliação oficial com Mojang, Microsoft ou Discord.</div>
     </div>
   </footer></body></html>

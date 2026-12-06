@@ -1,4 +1,4 @@
-/* MC-RP — identidade institucional. Sem bibliotecas, cookies ou rastreadores. */
+/* Identidade visual institucional MC-RP. */
 :root {
   color-scheme: dark;
   --bg: #080f16;
@@ -187,4 +187,17 @@ a:hover { color: #ffe7ac; }
   .roles dl { display: block; }
   .roles dt { padding-bottom: 0; }
   .roles dd { border: 0; padding-top: 5px; }
+}
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.documentos-menu { position: relative; }
+.documentos-menu summary { padding: 10px 14px; border-radius: 10px; color: #d3e2e3; cursor: pointer; font-size: .94rem; font-weight: 620; }
+.documentos-menu[open] summary, .documentos-menu summary:hover { color: var(--primary); background: rgba(145, 243, 210, .11); }
+.documentos-menu > div { position: absolute; right: 0; z-index: 1; width: max-content; max-width: min(18rem, calc(100vw - 28px)); border: 1px solid var(--border); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); padding: 6px; }
+.documentos-menu > div a { display: block; }
+.footer-links { max-width: 570px; }
+@media (max-width: 590px) {
+  .documentos-menu summary { padding: 6px 10px; font-size: .83rem; }
+  .documentos-menu[open] { width: 100%; }
+  .documentos-menu > div { position: static; }
 }

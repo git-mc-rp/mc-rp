@@ -28,6 +28,13 @@ form.addEventListener('change', (evento) => {
     atualizarModo();
   }
 });
+for (const atalho of document.querySelectorAll('[data-modo]')) {
+  atalho.addEventListener('click', () => {
+    const radio = [...campos.modo].find((opcao) => opcao.value === atalho.dataset.modo);
+    if (!radio.checked) radio.click();
+    radio.focus({ preventScroll: true });
+  });
+}
 campos.cpf.addEventListener('input', () => campos.cpf.setCustomValidity(''));
 
 function cpfValido(cpf) {
@@ -54,7 +61,7 @@ form.addEventListener('submit', (evento) => {
   dados.cpf = cpf.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4');
   const adulto = dados.modo === 'adulto';
   const codigo = crypto.randomUUID().toUpperCase();
-  const data = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo' }).format(new Date());
+  const data = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date());
   try {
     gerarTermo(window.jspdf.jsPDF, dados, adulto, codigo, data).save('civora-' + dados.modo + '-' + codigo + '.pdf');
     mensagem.textContent = 'PDF gerado. Código da solicitação ' + codigo;
