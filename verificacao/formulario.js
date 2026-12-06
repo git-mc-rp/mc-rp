@@ -9,7 +9,7 @@ let municipios = {};
 function atualizarModo() {
   const adulto = campos.modo.value === 'adulto';
   responsavel.hidden = responsavel.disabled = adulto;
-  adolescente.hidden = adolescente.disabled = adulto;
+  adolescente.hidden = campos.adolescenteNome.disabled = adulto;
   document.querySelector('#nome-label').textContent = adulto ? 'Nome completo' : 'Nome completo do responsável';
   document.querySelector('#cpf-label').textContent = adulto ? 'CPF' : 'CPF do responsável';
   download.disabled = !window.jspdf || (!adulto && !Object.keys(municipios).length);

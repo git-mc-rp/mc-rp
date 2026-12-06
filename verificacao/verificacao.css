@@ -1,7 +1,7 @@
 .verificacao { padding-bottom: 4rem; }
 #termo { display: grid; gap: 1rem; max-width: 45rem; }
 #termo :is(fieldset, label) { min-width: 0; }
-#termo label { display: grid; gap: .3rem; font-weight: 620; }
+#termo label:not([hidden]) { display: grid; gap: .3rem; font-weight: 620; }
 #termo fieldset { border: 1px solid var(--border); border-radius: 12px; margin: 0; padding: 1rem; }
 #termo fieldset:not([hidden]) { display: grid; gap: .75rem; }
 #termo .modos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
