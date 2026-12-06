@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; object-src 'none'; base-uri 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verificação | MC-RP</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="../assets/pena.png" type="image/png">
+<link rel="stylesheet" href="verificacao.css">
+<script defer src="jspdf.umd.min.js"></script>
+<script defer src="termos.js"></script>
+<script defer src="formulario.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="../" aria-label="MC-RP, página inicial"><img class="pena" src="../assets/pena.png" alt=""><img width="94" src="../assets/mc-rp.png" alt="MC-RP®"></a>
+      <nav aria-label="Navegação principal">
+        <a href="../">Início</a>
+        <a href="../contato.html">Contato</a>
+        <a href="../privacidade.html">Privacidade</a>
+        <a href="./" aria-current="page">Verificação</a>
+      </nav>
+    </div>
+  </header>
+<main id="conteudo" class="container verificacao">
+  <div class="page-top">
+  <h1>Verificação</h1>
+  <p class="lead">Preencha o termo de participação no Cívora RP e assine o PDF pelo Gov.br.</p>
+  </div>
+  <form id="termo" class="card">
+    <fieldset class="modos">
+      <legend>Tipo de verificação</legend>
+      <label><input type="radio" name="modo" value="menor" checked> Menor de 18 anos</label>
+      <label><input type="radio" name="modo" value="adulto"> 18 anos ou mais</label>
+    </fieldset>
+    <label><span id="nome-label">Nome completo do responsável</span><input name="nome" required maxlength="120"></label>
+    <label><span id="cpf-label">CPF do responsável</span><input name="cpf" required inputmode="numeric" maxlength="14"></label>
+    <fieldset id="responsavel">
+      <legend>Dados do responsável legal</legend>
+      <label>E-mail para contato e notificações<input name="email" required type="email" maxlength="150"></label>
+      <label>Relação com o adolescente<select name="relacao" required>
+        <option value="">Selecione</option><option>Mãe</option><option>Pai</option><option>Tutor(a) / Guardião(ã) Legal</option>
+      </select></label>
+      <div class="localidade">
+        <label>UF<select name="uf" required><option value="">Selecione</option></select></label>
+        <label>Cidade<select name="cidade" required disabled><option value="">Selecione a UF</option></select></label>
+      </div>
+    </fieldset>
+    <label>Nickname no Minecraft<input name="minecraft" required maxlength="32"></label>
+    <label>ID ou nome de usuário no Discord do jogador<input name="discord" required maxlength="64"></label>
+    <p>Os dados preenchidos ficam no navegador até você baixar o PDF.</p>
+    <button type="submit" class="button" disabled>Fazer download do termo</button>
+    <p id="mensagem" role="status"></p>
+  </form>
+  <section class="assinatura" aria-labelledby="assinar">
+    <h2 id="assinar">Assinatura e envio</h2>
+    <p><a href="https://www.gov.br/governodigital/pt-br/identidade/assinatura-eletronica/assinatura-eletronica/">Assinar pelo Gov.br</a></p>
+    <button type="button" class="button secondary" disabled>Enviar termo assinado</button>
+    <p>Envio indisponível enquanto o armazenamento privado estiver em configuração.</p>
+  </section>
+</main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top"><div><a class="brand" href="../"><img class="pena" src="../assets/pena.png" alt=""><img width="94" src="../assets/mc-rp.png" alt="MC-RP®"></a><p>Portal institucional da comunidade MC-RP e dos servidores participantes.</p></div><div class="footer-links"><a href="../">Início</a><a href="../contato.html">Contato</a><a href="../privacidade.html">Política de Privacidade</a></div></div>
+      <div class="footer-bottom">© 2026 MC-RP®. MC-RP® é uma marca registrada desde 2024. Projeto independente, sem afiliação oficial com Mojang, Microsoft, Discord ou Epic Games.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
+

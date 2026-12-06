@@ -42,3 +42,7 @@ A página foi produzida sem JavaScript, formulários, bibliotecas externas, font
 
 **Responsável pela privacidade:** Gabriel Araujo (@Lufano). Contato: mine.mcrp@gmail.com.
 Site institucional MC-RP
+
+## Aba Verificação
+
+Publique a pasta `verificacao` inteira junto com as páginas da raiz. Os termos são gerados no navegador e o fluxo KWS descrito na página inicial continua disponível. Revise a declaração de maioridade, marcada como rascunho, antes do uso oficial. O botão de envio depende de um serviço HTTPS com armazenamento privado e acesso autenticado na VPS. Enquanto esse serviço não estiver configurado, a página oferece apenas geração e download do termo e o link para assinatura pelo Gov.br.
